@@ -450,7 +450,7 @@ export default function Home() {
       <div className="mx-auto grid min-h-screen max-w-350 grid-cols-1 lg:grid-cols-[245px_minmax(400px,650px)_300px]">
 
         {/* LEFT SIDEBAR */}
-        <aside className="hidden border-r border-white/10 px-5 py-7 lg:block">
+        <aside className="block border-b border-white/10 px-4 py-4 lg:border-b-0 lg:border-r lg:px-5 lg:py-7">
           <h1 className="text-2xl font-black tracking-tight">
             APNA <span className="text-orange-400">BHARAT</span>
             <span className="text-blue-400"> X</span>
@@ -460,7 +460,7 @@ export default function Home() {
             India&apos;s Own Social Network
           </p>
 
-          <nav className="mt-10 space-y-3">
+        <nav className="mt-5 grid grid-cols-2 gap-2 lg:mt-10 lg:block lg:space-y-3">
             {navigation.map(([icon, name]) =>
               name === "Profile" ? (
                 <Link
